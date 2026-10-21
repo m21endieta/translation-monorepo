@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+  <PackageId>BackendMonorepo.Cqrs</PackageId>
+  <RootNamespace>BackendMonorepo.Cqrs</RootNamespace>
+  <Version>0.0.1</Version>
+</PropertyGroup>
+<ItemGroup>
+  <PackageReference Include="BackendMonorepo.EntityFramework" Version="0.0.1" />
+  <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.12" />
+  <PackageReference Include="RabbitMQ.Client" Version="7.0.0" />
+  <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="9.0.0" />
+</ItemGroup>
+</Project>

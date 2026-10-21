@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/apps/">
+    <Project Path="apps/Translations/Translations.csproj" />
+  </Folder>
+  <Folder Name="/packages/">
+    <Project Path="packages/EntityFramework/EntityFramework.csproj" />
+    <Project Path="packages/Cqrs/Cqrs.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+<PropertyGroup>
+  <PackageId>BackendMonorepo.Translations</PackageId>
+  <RootNamespace>BackendMonorepo.Translations</RootNamespace>
+  <Version>0.0.1</Version>
+</PropertyGroup>
+<ItemGroup>
+  <PackageReference Include="BackendMonorepo.EntityFramework" Version="0.0.1" />
+  <PackageReference Include="BackendMonorepo.Cqrs" Version="0.0.1" />
+</ItemGroup>
+</Project>
